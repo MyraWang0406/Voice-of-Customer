@@ -1,0 +1,14 @@
+{
+  "name": "auto-sentiment-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build --prefix frontend && node scripts/copy-dist.mjs",
+    "dev": "npm run dev --prefix frontend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
