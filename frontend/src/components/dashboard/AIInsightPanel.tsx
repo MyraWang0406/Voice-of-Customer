@@ -214,8 +214,8 @@ ${query.trim()}
     <aside className="rounded-xl border border-slate-200 bg-white px-5 py-5 shadow-sm">
       {/* 标题 + 图标 */}
       <div className="mb-4 flex items-center gap-3">
-        <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-sky-100 shadow">
-          <SparklesIcon className="h-5 w-5" />
+        <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 text-white shadow-md">
+          <span className="text-lg">📚</span>
         </div>
         <div>
           <h3 className="text-sm font-semibold text-slate-900">

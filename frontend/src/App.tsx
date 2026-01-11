@@ -27,7 +27,7 @@ const TopBanner: React.FC = () => {
         <div className="flex items-start gap-3">
           {/* Logo 图标块 */}
           <div className="mt-1 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 shadow-inner backdrop-blur-sm">
-            <span className="text-xl">⚡</span>
+            <span className="text-xl">📚</span>
           </div>
           <div>
             <div className="flex flex-wrap items-center gap-2">
