@@ -121,7 +121,7 @@ const Watermark: React.FC = () => {
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen bg-blue-50/30 text-slate-900 font-sans antialiased">
+    <div className="min-h-screen bg-blue-50/30 text-blue-900 font-sans antialiased">
       <TopBanner />
       <main className="mx-auto max-w-7xl px-4 pb-10 pt-5 sm:px-6 lg:px-8">
         <Dashboard />
