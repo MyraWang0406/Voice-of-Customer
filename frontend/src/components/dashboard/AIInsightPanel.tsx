@@ -70,12 +70,12 @@ export default function AIInsightPanel({ category }: AIInsightPanelProps) {
     setStructuredResult(null)
 
     try {
-      // 智谱 API 配置
-      const apiKey = import.meta.env.VITE_ZHIPU_API_KEY || 'f5ad8471880e47528ad781a439ec3cbc.satMgseAgsrhyNy8'
-      const apiUrl = import.meta.env.VITE_ZHIPU_API_URL || 'https://open.bigmodel.cn/api/paas/v4/chat/completions'
+      // 千问 API 配置
+      const apiKey = import.meta.env.VITE_QWEN_API_KEY || 'sk-94c32c54f9234f89b35f6ac9ae7d0ef7'
+      const apiUrl = import.meta.env.VITE_QWEN_API_URL || 'https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions'
 
       if (!apiKey) {
-        throw new Error('智谱 API Key 未配置')
+        throw new Error('千问 API Key 未配置')
       }
 
       // 构建提示词 - 要求返回 JSON 格式
@@ -106,7 +106,7 @@ ${query.trim()}
 
 请返回结构化的 JSON 格式分析结果，包含核心关注点、比较优势、有待提高的点、品类用户其他关注、GTM 推广建议，以及新产品战略定位（如果存在市场空白机会）。`
 
-      // 智谱 API 调用
+      // 千问 API 调用
       const response = await fetch(apiUrl, {
         method: 'POST',
         headers: {
@@ -114,7 +114,7 @@ ${query.trim()}
           'Authorization': `Bearer ${apiKey}`,
         },
         body: JSON.stringify({
-          model: 'glm-4', // 智谱 GLM-4 模型
+          model: 'qwen-turbo', // 千问 Turbo 模型
           messages: [
             { role: 'system', content: systemPrompt },
             { role: 'user', content: userPrompt },
@@ -133,7 +133,7 @@ ${query.trim()}
       
       // 检查响应格式
       if (!data.choices || !data.choices[0] || !data.choices[0].message) {
-        throw new Error('API 响应格式错误，请检查智谱 API 配置')
+        throw new Error('API 响应格式错误，请检查千问 API 配置')
       }
       
       const aiAnswer = data.choices[0].message.content || '未获取到有效回答'
@@ -160,7 +160,7 @@ ${query.trim()}
       setAnswer(aiAnswer)
       setStructuredResult(parsedResult)
     } catch (error) {
-      console.error('智谱 API 调用失败:', error)
+      console.error('千问 API 调用失败:', error)
       const errorMessage = error instanceof Error ? error.message : '未知错误'
       
       // 如果是余额不足，显示 mock 数据以便预览
