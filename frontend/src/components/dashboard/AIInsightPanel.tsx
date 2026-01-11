@@ -70,12 +70,12 @@ export default function AIInsightPanel({ category }: AIInsightPanelProps) {
     setStructuredResult(null)
 
     try {
-      // 千问 API 配置
-      const apiKey = import.meta.env.VITE_QWEN_API_KEY || 'sk-94c32c54f9234f89b35f6ac9ae7d0ef7'
+      // 千问 API 配置（从环境变量读取，不硬编码）
+      const apiKey = import.meta.env.VITE_QWEN_API_KEY
       const apiUrl = import.meta.env.VITE_QWEN_API_URL || 'https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions'
 
       if (!apiKey) {
-        throw new Error('千问 API Key 未配置')
+        throw new Error('千问 API Key 未配置，请在环境变量中设置 VITE_QWEN_API_KEY')
       }
 
       // 构建提示词 - 要求返回 JSON 格式
