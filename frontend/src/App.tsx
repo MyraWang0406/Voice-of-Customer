@@ -34,7 +34,7 @@ const TopBanner: React.FC = () => {
               <h1 className="text-lg font-semibold leading-tight sm:text-xl">
                 锦书舆情 Copilot
               </h1>
-              <span className="rounded-full bg-emerald-400/20 px-2 py-0.5 text-[10px] font-bold text-emerald-100 ring-1 ring-inset ring-emerald-400/40">
+              <span className="rounded-full bg-blue-400/20 px-2 py-0.5 text-[10px] font-bold text-blue-100 ring-1 ring-inset ring-blue-400/40">
                 Beta
               </span>
             </div>
@@ -61,8 +61,8 @@ const TopBanner: React.FC = () => {
           {/* 状态行：运行状态 + 更新时间 */}
           <div className="flex flex-wrap items-center gap-2 text-[11px] text-sky-100/80">
             <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-400 opacity-75" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-blue-400" />
             </span>
             <span>系统运行中 · BrandSentimentIndex</span>
             <span className="hidden sm:inline">|</span>
@@ -102,14 +102,14 @@ const TopBanner: React.FC = () => {
 const Watermark: React.FC = () => {
   return (
     <div className="pointer-events-none fixed bottom-4 right-4 z-40">
-      <div className="pointer-events-auto max-w-xs rounded-lg border border-slate-700 bg-slate-900/95 px-4 py-3 text-[11px] text-slate-200 shadow-xl backdrop-blur">
-        <div className="font-semibold text-slate-50">
+      <div className="pointer-events-auto max-w-xs rounded-lg border border-blue-700 bg-blue-900/95 px-4 py-3 text-[11px] text-blue-200 shadow-xl backdrop-blur">
+        <div className="font-semibold text-blue-50">
           锦书舆情 Copilot · 仅供个人原型展示
         </div>
-        <div className="mt-1 text-[10px] text-slate-300">
+        <div className="mt-1 text-[10px] text-blue-300">
           禁止商用 / 抄袭 / 转载
         </div>
-        <div className="mt-2 text-[10px] leading-relaxed text-slate-300">
+        <div className="mt-2 text-[10px] leading-relaxed text-blue-300">
           联系作者：myrawzm0406@163.com
           <br />
           WeChat: 15301052620
@@ -121,7 +121,7 @@ const Watermark: React.FC = () => {
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans antialiased">
+    <div className="min-h-screen bg-blue-50/30 text-slate-900 font-sans antialiased">
       <TopBanner />
       <main className="mx-auto max-w-7xl px-4 pb-10 pt-5 sm:px-6 lg:px-8">
         <Dashboard />
