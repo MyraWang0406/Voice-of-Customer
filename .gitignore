@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Node.js / Frontend
+**/node_modules/
+**/dist/
+**/.next/
+**/build/
+**/.cache/
+**/.vite/
+
+# 数据文件（不提交到 Git）
+*.csv
+*.json
+*.jsonl
+!requirements.txt
+!package.json
+!package-lock.json
+!tsconfig.json
+!frontend/src/data/*.json
+
+# 输出目录（爬虫结果，文件太大）
+output/
+**/output/
+
+# 数据目录
+data/
+**/data/
+!frontend/src/data/
+
+# Cookie 文件（敏感信息）
+bilibili_cookie.txt
+*_cookie.txt
+**/*_cookie.txt
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# 进度文件
+*_progress.json
+**/*_progress.json
+
+# 浏览器数据
+tmp_browser_data/
+tmp_browser_data_*/
+**/tmp_browser_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+**/*.log
+
+# 临时文件
+*.tmp
+*.temp
+**/*.tmp
+**/*.temp
