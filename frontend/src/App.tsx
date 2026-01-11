@@ -102,7 +102,7 @@ const TopBanner: React.FC = () => {
 const Watermark: React.FC = () => {
   return (
     <div className="pointer-events-none fixed bottom-4 right-4 z-40">
-      <div className="pointer-events-auto max-w-xs rounded-lg border border-blue-700 bg-blue-900/95 px-4 py-3 text-[11px] text-blue-200 shadow-xl backdrop-blur">
+      <div className="pointer-events-auto max-w-xs rounded-lg border border-blue-800 bg-blue-950/95 px-4 py-3 text-[11px] text-blue-200 shadow-xl backdrop-blur">
         <div className="font-semibold text-blue-50">
           锦书舆情 Copilot · 仅供个人原型展示
         </div>

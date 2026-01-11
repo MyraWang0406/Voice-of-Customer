@@ -17,7 +17,7 @@ code {
     monospace;
 }
 
-/* 蓝色系水波动画效果 - 纯蓝色，无灰色/绿色/紫色 */
+/* 蓝色系水波动画效果 - 纯蓝色，科技感+时尚感，流畅水波 */
 @keyframes wave-flow {
   0% {
     background-position: 0% 50%;
@@ -33,9 +33,29 @@ code {
 @keyframes wave-shimmer {
   0% {
     transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.3;
   }
   100% {
     transform: translateX(100%) translateY(100%) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+@keyframes wave-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0.4;
   }
 }
 
@@ -44,14 +64,15 @@ code {
   background: linear-gradient(
     135deg,
     #60A5FA 0%,
-    #3B82F6 20%,
-    #2563EB 40%,
-    #1D4ED8 60%,
-    #1E40AF 80%,
-    #1E3A8A 100%
+    #3B82F6 15%,
+    #2563EB 30%,
+    #1D4ED8 50%,
+    #2563EB 70%,
+    #3B82F6 85%,
+    #60A5FA 100%
   );
-  background-size: 300% 300%;
-  animation: wave-flow 10s ease-in-out infinite;
+  background-size: 400% 400%;
+  animation: wave-flow 12s ease-in-out infinite;
   overflow: hidden;
 }
 
@@ -62,13 +83,28 @@ code {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: linear-gradient(
-    45deg,
-    transparent 30%,
-    rgba(255, 255, 255, 0.1) 50%,
-    transparent 70%
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(255, 255, 255, 0.15) 0%,
+    transparent 50%
   );
-  animation: wave-shimmer 8s linear infinite;
+  animation: wave-shimmer 10s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.blue-wave-bg::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at 70% 70%,
+    rgba(255, 255, 255, 0.1) 0%,
+    transparent 60%
+  );
+  animation: wave-ripple 8s ease-in-out infinite;
   pointer-events: none;
 }
 
@@ -77,14 +113,15 @@ code {
   background: linear-gradient(
     135deg,
     #60A5FA 0%,
-    #3B82F6 20%,
-    #2563EB 40%,
-    #1D4ED8 60%,
-    #1E40AF 80%,
-    #1E3A8A 100%
+    #3B82F6 15%,
+    #2563EB 30%,
+    #1D4ED8 50%,
+    #2563EB 70%,
+    #3B82F6 85%,
+    #60A5FA 100%
   );
-  background-size: 300% 300%;
-  animation: wave-flow 8s ease-in-out infinite;
+  background-size: 400% 400%;
+  animation: wave-flow 10s ease-in-out infinite;
   overflow: hidden;
 }
 
@@ -95,13 +132,28 @@ code {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: linear-gradient(
-    45deg,
-    transparent 30%,
-    rgba(255, 255, 255, 0.15) 50%,
-    transparent 70%
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(255, 255, 255, 0.2) 0%,
+    transparent 50%
   );
-  animation: wave-shimmer 6s linear infinite;
+  animation: wave-shimmer 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.blue-wave-button::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+    ellipse at 60% 60%,
+    rgba(255, 255, 255, 0.15) 0%,
+    transparent 60%
+  );
+  animation: wave-ripple 6s ease-in-out infinite;
   pointer-events: none;
 }
 
@@ -111,11 +163,11 @@ code {
     #3B82F6 0%,
     #2563EB 20%,
     #1D4ED8 40%,
-    #1E40AF 60%,
-    #1E3A8A 80%,
-    #1E3A8A 100%
+    #2563EB 60%,
+    #3B82F6 80%,
+    #60A5FA 100%
   );
-  background-size: 300% 300%;
+  background-size: 400% 400%;
 }
 
 .blue-wave-button > * {
