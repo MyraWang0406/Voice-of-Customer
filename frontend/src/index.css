@@ -17,7 +17,7 @@ code {
     monospace;
 }
 
-/* 蓝色系水波动画效果 */
+/* 蓝色系水波动画效果 - 纯蓝色，无灰色/绿色/紫色 */
 @keyframes wave-flow {
   0% {
     background-position: 0% 50%;
@@ -30,40 +30,95 @@ code {
   }
 }
 
+@keyframes wave-shimmer {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(45deg);
+  }
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(45deg);
+  }
+}
+
 .blue-wave-bg {
+  position: relative;
   background: linear-gradient(
     135deg,
     #0ea5e9 0%,
-    #0284c7 25%,
-    #0369a1 50%,
-    #075985 75%,
-    #0c4a6e 100%
+    #0284c7 20%,
+    #0369a1 40%,
+    #075985 60%,
+    #0c4a6e 80%,
+    #082f49 100%
   );
-  background-size: 200% 200%;
-  animation: wave-flow 8s ease infinite;
+  background-size: 300% 300%;
+  animation: wave-flow 10s ease-in-out infinite;
+  overflow: hidden;
+}
+
+.blue-wave-bg::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 70%
+  );
+  animation: wave-shimmer 8s linear infinite;
+  pointer-events: none;
 }
 
 .blue-wave-button {
+  position: relative;
   background: linear-gradient(
     135deg,
     #3b82f6 0%,
-    #2563eb 25%,
-    #1d4ed8 50%,
-    #1e40af 75%,
-    #1e3a8a 100%
+    #2563eb 20%,
+    #1d4ed8 40%,
+    #1e40af 60%,
+    #1e3a8a 80%,
+    #172554 100%
   );
-  background-size: 200% 200%;
-  animation: wave-flow 6s ease infinite;
+  background-size: 300% 300%;
+  animation: wave-flow 8s ease-in-out infinite;
+  overflow: hidden;
+}
+
+.blue-wave-button::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 70%
+  );
+  animation: wave-shimmer 6s linear infinite;
+  pointer-events: none;
 }
 
 .blue-wave-button:hover {
   background: linear-gradient(
     135deg,
     #2563eb 0%,
-    #1d4ed8 25%,
-    #1e40af 50%,
-    #1e3a8a 75%,
-    #1e3a8a 100%
+    #1d4ed8 20%,
+    #1e40af 40%,
+    #1e3a8a 60%,
+    #172554 80%,
+    #172554 100%
   );
-  background-size: 200% 200%;
+  background-size: 300% 300%;
+}
+
+.blue-wave-button > * {
+  position: relative;
+  z-index: 1;
 }

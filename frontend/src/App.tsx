@@ -79,7 +79,7 @@ const TopBanner: React.FC = () => {
             </button>
             <button
               onClick={handleImportData}
-              className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-blue-700 shadow-sm transition hover:bg-blue-50"
+              className="rounded-lg border border-white/40 bg-white/20 px-3 py-1.5 text-xs font-semibold text-white shadow-sm transition hover:bg-white/30 backdrop-blur-sm"
             >
               导入数据
             </button>
