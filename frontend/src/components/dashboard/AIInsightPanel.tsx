@@ -263,7 +263,7 @@ ${query.trim()}
         type="button"
         onClick={handleGenerate}
         disabled={loading || !query.trim()}
-        className="flex w-full items-center justify-center rounded-lg bg-gradient-to-r from-sky-600 to-indigo-600 px-4 py-2.5 text-xs font-semibold text-white shadow-md transition hover:from-sky-700 hover:to-indigo-700 disabled:cursor-not-allowed disabled:opacity-60"
+        className="flex w-full items-center justify-center rounded-lg blue-wave-button px-4 py-2.5 text-xs font-semibold text-white shadow-md transition hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-60 disabled:animate-none"
       >
         {loading ? (
           <>

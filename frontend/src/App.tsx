@@ -21,8 +21,8 @@ const TopBanner: React.FC = () => {
   }
 
   return (
-    <header className="w-full bg-gradient-to-r from-sky-600 via-sky-600 to-sky-700 text-white shadow-md">
-      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+    <header className="w-full blue-wave-bg text-white shadow-md relative overflow-hidden">
+      <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8 relative z-10">
         {/* 左侧：Logo + 标题 + 副标题 */}
         <div className="flex items-start gap-3">
           {/* Logo 图标块 */}
@@ -73,19 +73,19 @@ const TopBanner: React.FC = () => {
           <div className="flex gap-2">
             <button
               onClick={handleOpenDocs}
-              className="rounded-lg border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-medium text-white shadow-sm transition hover:bg-white/20"
+              className="rounded-lg border border-white/30 bg-white/15 px-3 py-1.5 text-xs font-medium text-white shadow-sm transition hover:bg-white/25 backdrop-blur-sm"
             >
               使用说明
             </button>
             <button
               onClick={handleImportData}
-              className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-sky-700 shadow-sm transition hover:bg-slate-50"
+              className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-blue-700 shadow-sm transition hover:bg-blue-50"
             >
               导入数据
             </button>
             <button
               onClick={handleRefresh}
-              className="rounded-lg border border-white/15 bg-sky-700/80 px-3 py-1.5 text-xs font-medium text-white shadow-sm transition hover:bg-sky-800"
+              className="rounded-lg blue-wave-button px-3 py-1.5 text-xs font-medium text-white shadow-md transition hover:shadow-lg"
             >
               刷新
             </button>

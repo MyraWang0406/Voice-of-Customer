@@ -16,3 +16,54 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* 蓝色系水波动画效果 */
+@keyframes wave-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.blue-wave-bg {
+  background: linear-gradient(
+    135deg,
+    #0ea5e9 0%,
+    #0284c7 25%,
+    #0369a1 50%,
+    #075985 75%,
+    #0c4a6e 100%
+  );
+  background-size: 200% 200%;
+  animation: wave-flow 8s ease infinite;
+}
+
+.blue-wave-button {
+  background: linear-gradient(
+    135deg,
+    #3b82f6 0%,
+    #2563eb 25%,
+    #1d4ed8 50%,
+    #1e40af 75%,
+    #1e3a8a 100%
+  );
+  background-size: 200% 200%;
+  animation: wave-flow 6s ease infinite;
+}
+
+.blue-wave-button:hover {
+  background: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #1d4ed8 25%,
+    #1e40af 50%,
+    #1e3a8a 75%,
+    #1e3a8a 100%
+  );
+  background-size: 200% 200%;
+}
