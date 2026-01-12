@@ -112,12 +112,12 @@ code {
   position: relative;
   background: linear-gradient(
     135deg,
-    #3B82F6 0%,
-    #2563EB 20%,
-    #1D4ED8 40%,
-    #1E40AF 60%,
-    #1D4ED8 80%,
-    #2563EB 100%
+    #2563EB 0%,
+    #1D4ED8 20%,
+    #1E40AF 40%,
+    #1E3A8A 60%,
+    #1E40AF 80%,
+    #1D4ED8 100%
   );
   background-size: 400% 400%;
   animation: wave-flow 10s ease-in-out infinite;
@@ -159,12 +159,12 @@ code {
 .blue-wave-button:hover {
   background: linear-gradient(
     135deg,
-    #2563EB 0%,
-    #1D4ED8 20%,
-    #1E40AF 40%,
-    #1D4ED8 60%,
-    #2563EB 80%,
-    #3B82F6 100%
+    #1D4ED8 0%,
+    #1E40AF 20%,
+    #1E3A8A 40%,
+    #1E40AF 60%,
+    #1D4ED8 80%,
+    #2563EB 100%
   );
   background-size: 400% 400%;
 }
