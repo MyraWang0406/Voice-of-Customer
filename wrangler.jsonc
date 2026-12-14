@@ -1,6 +1,6 @@
 
 {
-  "name": "auto-sentiment-copilot-v1",
+  "name": "voice-of-customer",
   "compatibility_date": "2026-12-14",
   "assets": {
     "directory": "./dist",
